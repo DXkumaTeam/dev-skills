@@ -10,8 +10,8 @@ npx skills add ProjectKuma/skills@<skill-name>
 
 ## Skills
 
-| Skill | Description |
-|---|---|
+| Skill                                                                    | Description                                                                                                                                                                                                   |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [`multi-agent-collaboration`](skills/multi-agent-collaboration/SKILL.md) | Discipline for coordinating multiple concurrent agent sessions that share state — a task queue, a design doc, a git working tree, a memory store. Distilled from real multi-session failures and their fixes. |
 
 ## Layout

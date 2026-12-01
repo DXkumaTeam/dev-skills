@@ -18,7 +18,7 @@ Rules for when several independently-running agents — different sessions of th
 
 **Shared records don't get a first person.** Any persistent record multiple agents will read — shared memory, shared docs, a handoff note — is ambiguous in first person. "I" means something clear to the agent that wrote it and something misleading to the next one, who may read another agent's position as if it were their own. Write the acting role or agent by name; if there's no role name, name the author explicitly.
 
-**Append, don't rewrite.** A shared decision record represents a judgment made at a point in time. When understanding moves on, add a new, dated section — don't edit the old one in place. Overwriting breaks the thread of *when this was decided and on what basis*, which is exactly what another agent needs to judge whether the decision still holds.
+**Append, don't rewrite.** A shared decision record represents a judgment made at a point in time. When understanding moves on, add a new, dated section — don't edit the old one in place. Overwriting breaks the thread of _when this was decided and on what basis_, which is exactly what another agent needs to judge whether the decision still holds.
 
 **No orphaned findings.** Noticing a gap, a risk, or an open question isn't the same as handling it. Give it a concrete, checkable destination — a ticket, a task, a memory entry — and note what stage it's at. A finding with no destination quietly evaporates between agents and between sessions: everyone assumes someone else has it, and there's no one place that proves it's still alive.
 
